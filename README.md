@@ -11,6 +11,8 @@ behavior and compatibility notes.
 
 Available plugins:
 
+- [Thermal Guard](plugins/thermal_guard/README.md) observes extruder temperature and records candidate anomalies for pilot review.
+
 - `calibration_history`: append-only records for calibration starts and
   successful completions, with per-run identifiers and elapsed time.
 
